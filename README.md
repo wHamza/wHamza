@@ -12,10 +12,7 @@
   <img alt="Python" src="https://img.shields.io/badge/Python-0d1b3e?style=for-the-badge&logo=python&logoColor=ffffff">
   <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-0d1b3e?style=for-the-badge&logo=pytorch&logoColor=ffffff">
   <img alt="PyTorch Geometric" src="https://img.shields.io/badge/PyG-0d1b3e?style=for-the-badge&logo=pyg&logoColor=ffffff">
-  <img alt="Weights and Biases" src="https://img.shields.io/badge/W%26B-0d1b3e?style=for-the-badge&logo=weightsandbiases&logoColor=ffffff">
   <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-0d1b3e?style=for-the-badge&logo=opencv&logoColor=ffffff">
-  <img alt="Go" src="https://img.shields.io/badge/Go-0d1b3e?style=for-the-badge&logo=go&logoColor=ffffff">
-  <img alt="C" src="https://img.shields.io/badge/C%20%2F%20ESP--IDF-0d1b3e?style=for-the-badge&logo=espressif&logoColor=ffffff">
 </p>
 
 <img src="assets/divider.svg" width="100%" height="14" alt="">
